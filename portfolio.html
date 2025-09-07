@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        header
+        {
+            padding: 20px ;
+            box-shadow: 0px 0px 15px gray;
+        }
+       
+        footer {
+              display: flex;
+              flex-direction: column;
+              justify-content: center;
+              align-items: center;
+              padding: 100px;
+              box-shadow: 0px 0px 15px grey;
+        }
+        div >i{
+
+            margin: 20px;
+            border: 2px solid black;
+            border-radius: 50%;
+            padding: 10px;
+
+        }
+        nav{
+            display: flex;
+            justify-content: center;
+            gap: 80px;
+        }
+        nav a{
+            text-decoration: none;
+            font-size: large;
+            padding: 20px;
+            letter-spacing: 10px;
+        }
+        #maindivone
+        {
+            margin-top: 10%;
+            display: flex;
+           
+        }
+      
+        #profilediv
+        {
+         border: 2px solid green;
+         height: auto;
+         width: 30%;
+         margin: 20px;
+         box-shadow: 0px 0px 15px gray;
+        }
+        #infodiv
+        {
+            /* border: 2px solid yellow; */
+            height: auto;
+            width: 70%;
+            position: relative;
+        }
+        #infodiv h4
+        {
+          position: absolute;
+          top: 20%;
+          left: 20px;
+        }
+        #infodiv h1
+        {
+          position: absolute;
+          top: 30%;
+          left: 20px;
+          color: orange;
+        }
+        #infodiv p
+        {
+          position: absolute;
+          top: 50%;
+          left: 20px;
+          line-height: 30px;
+          font-size: large;
+        }
+        #profilediv img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* or contain */
+        }
+
+        #maindivtwo
+        {
+            display: flex;
+            margin-top: 10%;
+            position: relative;
+        }
+        #roledivone,#roledivtwo
+        {
+            flex: 1;
+            margin: 10px;
+            box-shadow: 15px 0px 0px whitesmoke;
+             flex-direction: column;   
+              align-items: center;      
+              text-align: center;  
+        }
+
+        /* #maindivthree
+        {
+            display: flex;
+        }
+        #skill1 img,#skill2 img,#skill3 img,#skill4 img,#skill5 img,#skill6 img
+        {
+          max-width: 80%;
+            max-height: 80%;
+           object-fit: contain;
+      
+           
+        }
+
+        #skill1,#skill2,#skill3,#skill4,#skill5,#skill6
+        {
+            flex:1;
+            margin: 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+           margin: 40px;
+            height: 150px;   
+            width: 150px;   
+       
+        } */
+
+/* 
+      #maindivthree {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: nowrap;  
+    overflow-x: auto;    
+    margin: 50px;
+} */
+
+#maindivthree {
+  display: flex;
+  gap: 30px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+}
+
+
+
+#maindivthree > div {
+    width: 160px;
+    height: 220px;
+    border: 2px solid green;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between; /* keeps image at top, % at bottom */
+    text-align: center;
+    padding: 15px;
+    box-shadow: 0px 2px 12px rgba(0,0,0,0.15);
+    border-radius: 12px;
+    background: #fff;
+}
+
+#maindivthree img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+
+#maindivthree h1 {
+    font-size: 16px;
+    margin: 0;  /* no extra margin */
+    word-break: break-word;
+    white-space: normal;
+}
+
+#maindivthree h3 {
+    font-size: 14px;
+    font-weight: bold;
+    margin: 0;  /* no extra margin */
+}
+
+
+        #maindivfour
+        {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin: 30px;
+        }   
+        #maindivfour > div
+        {
+            height: 360px;
+            width: 520px;
+            display: flex;
+            flex-direction: column;
+            /* text-align: center; */
+             justify-content: center; /* vertical centering */
+            align-items: center;    /* horizontal centering */
+            margin: 10px;   
+            padding: 10px;
+            border: 2px solid greenyellow;
+            box-shadow: 0px 0px 15px greenyellow;
+            overflow: hidden;
+        }
+          #project1 img,#project2 img,#project3 img{
+           height: 140px;
+            width: 100%;
+            object-fit: cover ;
+          }
+        .btn1
+        {
+            border-radius: 20px;
+            width: 100px;
+            height: 50px;
+
+        }
+
+        @media (max-width: 768px) {
+  #maindivone { flex-direction: column; }
+  #maindivfour { flex-direction: column; }
+}
+
+
+#maindivfour > div:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 4px 20px rgba(0,0,0,0.3);
+  transition: all 0.3s ease;
+}
+
+.btn1:hover {
+  background-color: greenyellow;
+  cursor: pointer;
+}
+
+        .skillsheading
+        {
+            margin-top: 150px;
+            color: chocolate;
+        }
+        
+
+
+      
+     
+
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#maindivthree">Skills</a>
+            <a href="#maindivfour">Projects</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <div id="maindivone">
+            <div id="profilediv">
+            <img src="profile_porfolio.jpg" alt="Error">
+            </div>
+
+            <div id="infodiv">
+             <h4>Hi I'm</h4>
+             <h1>Kumar</h1>
+             <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil, inventore vel optio natus consectetur quam officiis totam impedit. Nihil repellendus voluptas maiores quas eos dolorem cum cupiditate distinctio, maxime quam!</p>
+            </div>
+        </div>
+
+        <div id="maindivtwo">
+
+            <div id="roledivone">
+            <i class="fa-solid fa-code"></i>
+             <h2>Software Developer</h2>
+             <p>A software developer designs, codes, tests, and maintains computer programs and systems to meet user needs and business goals. Their role involves the entire software development lifecycle (SDLC), from understanding requirements and designing solutions to writing code, fixing bugs, and deploying final applications for devices and networks.</p>
+            </div>
+            <div id="roledivtwo">
+            <i class="fa-solid fa-code"></i>
+             <h2>Techinical Trainer</h2>
+              <p>A technical trainer is an educator who designs and delivers training programs to help people learn specific technical skills or operate new technologies, ensuring employees can perform their jobs effectively. Key responsibilities include assessing training needs, developing courses and materials, conducting training sessions. </p>
+            </div>
+
+
+
+
+            </div>
+
+    <h1 class="skillsheading"><center>Skills</center></h1>
+            <!-- <marquee behavior="scroll" direction="left" scrollamount="20"> -->
+            <div id="maindivthree">
+          
+                <div id="skill1">
+                 <img src="java.png" alt="Error">
+                 <h1>JAVA</h1>
+                 <h3>90%</h3>
+                </div>
+                <div id="skill2">
+                   <img src="html.jfif" alt="Error">
+                 <h1>HTML</h1>
+                 <h3>80%</h3>
+                </div>
+                <div id="skill3">
+                     <img src="css.jfif" alt="Error">
+                 <h1>CSS</h1>
+                 <h3>70%</h3>
+
+                </div>
+                <div id="skill4">
+                     <img src="java_script.png" alt="Error">
+                 <h1>JAVA SCRIPT</h1>
+                 <h3>80%</h3>
+
+                </div>
+                <div id="skill5">
+                     <img src="github.png" alt="Error">
+                 <h1>GITHUB</h1>
+                 <h3>90%</h3>
+
+                </div>
+                <div id="skill6">
+                     <img src="mysql.png" alt="Error">
+                 <h1>MYSQL</h1>
+                 <h3>80%</h3>
+                 
+
+                </div>
+
+
+            </div>
+        <!-- </marquee> -->
+
+             <h1 class="skillsheading"><center>Projects</center></h1>
+                <div id="maindivfour">
+
+                <div id="project1">
+                    <img src="e_commerce.jpg" alt="Error">
+                    <h2> E-Commerce Project</h2>
+                    <button class="btn1">View Project</button>
+                </div>
+                <div id="project2">
+                    <img src="Banking_project.jfif" alt="Error">
+                    <h2>Banking Project</h2>
+                    <button class="btn1">View Project</button>
+                </div>
+                <div id="project3">
+                    <img src="ERP_project.jpg" alt="Error">
+                    <h2> ERP Project</h2>
+                    <button class="btn1">View Project</button>
+                </div>
+
+        </div>
+    </main>
+    <footer>
+        <div><h3>Kumarxyz867@gmail.com</h3></div>
+        <div>
+         <i class="fa-brands fa-linkedin"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-github"></i>
+        </div>
+       
+    </footer>
+</body>
+</html>

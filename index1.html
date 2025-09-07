@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      #one
+      {
+        color:blue;
+      }
+    </style>
+</head>
+<body>
+    <h1 id="one">Welcome to Pentagon Space</h1>
+     <button id="btn1" onclick="changeColor()">Click Here to change color</button>
+    
+    <p id="two"></p>
+    <h3 id="three"></h3>
+    <h4 id="four">Hi Welcome to the class</h4>
+    <button onclick="Change()">Click Here</button>
+    <script>
+       let ref= document.getElementById('one')
+       console.log(ref)
+       let pref=document.getElementById('two')
+       pref.innerHTML="Hello How Are You"
+       let a=document.getElementById('three')
+       a.textContent="this is text content"
+      
+       function Change()
+       {
+        let href=document.getElementById('four')
+       href.innerHTML="Thank you for visiting"
+       }
+
+
+   function changeColor()
+     {
+       let z= document.getElementById("one")
+        z.style.color="pink"
+       z.innerHTML="jij"
+     }
+    </script>
+</body>
+</html>
